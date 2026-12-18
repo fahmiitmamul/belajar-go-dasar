@@ -8,4 +8,14 @@ func main() {
 
 	name = "Eko Khannedy"
 	fmt.Println(name)
+
+	var (
+		firstName = "Eko"
+		middleName = "Kurniawan"
+		lastName = "Khannedy"
+	)
+
+	fmt.Println(firstName)
+	fmt.Println(middleName)
+	fmt.Println(lastName)
 }
